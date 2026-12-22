@@ -1,6 +1,15 @@
-# Pagewise · Reading Room v7.3.7
+# Pagewise · Reading Room v7.4.0
 
 Pagewise is a local-first reading PWA for PDF books, book-wide journals, and Apple Pencil annotations. The application UI, CSS, JavaScript, and a developer-only handover are embedded in `index.html`. The PWA also needs its manifest, service worker, icons, and bundled PDF.js files.
+
+## New in 7.4.0
+
+- **Plan tab.** The reading order (workbook, 21 primary books, 30 secondary books), every book on the reading list with where it came from and why, videos and courses, and the whole guide.
+- **Novels tab.** The 7-book novel track, matched to your plan books with one question each, and the 14-book general novel shelf with length, heads-up and what was checked.
+- **Books are recognised.** Import a PDF in any order and Pagewise links it to the plan by title and author. If unsure, it asks. You can also link or unlink by hand.
+- **The plan's suggestions are features.** Exposure ladder, Live Three if-then plans, bedtime log, recall cards on day 1, 7, 30 and 90, evidence file, weekly and 4-week reviews, social skill of the week, health checklist, calendar reminders.
+- Plan data is included in backups.
+- Note: the reading plan is part of the app's source, so on a public GitHub Pages site anyone can read it. What you write in the app stays on your device.
 
 ## New in 7.3.7
 

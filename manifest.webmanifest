@@ -12,6 +12,7 @@
   "categories": ["books", "education", "lifestyle"],
   "shortcuts": [
     {"name":"Today","short_name":"Today","url":"./#today","icons":[{"src":"./icons/icon-192.png","sizes":"192x192"}]},
+    {"name":"Plan","short_name":"Plan","url":"./#plan","icons":[{"src":"./icons/icon-192.png","sizes":"192x192"}]},
     {"name":"Journals","short_name":"Journals","url":"./#notes","icons":[{"src":"./icons/icon-192.png","sizes":"192x192"}]}
   ],
   "icons": [

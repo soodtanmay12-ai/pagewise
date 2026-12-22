@@ -1,9 +1,9 @@
-/* Pagewise service worker · v7.3.7
+/* Pagewise service worker · v7.4.0
    Contract (see handover): cache `pagewise-reading-room-<app version>`; cache-first assets; network-first navigation with a
    3.5 s timeout and an offline fallback to the cached shell; updates wait for the user (no skipWaiting on install, only on the
    SKIP_WAITING message); only caches with the Pagewise prefix are ever read or deleted, because other apps can share this origin.
    Release rule: VERSION must change every release, otherwise the browser sees an identical sw.js and never offers an update. */
-const VERSION='7.3.7';
+const VERSION='7.4.0';
 const PREFIX='pagewise-reading-room-';
 const CACHE=PREFIX+VERSION;
 const NAV_TIMEOUT=3500;
