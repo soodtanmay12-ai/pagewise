@@ -1,6 +1,34 @@
-# Pagewise · Reading Room v7.4.0
+# Pagewise · Reading Room v7.7.0
 
 Pagewise is a local-first reading PWA for PDF books, book-wide journals, and Apple Pencil annotations. The application UI, CSS, JavaScript, and a developer-only handover are embedded in `index.html`. The PWA also needs its manifest, service worker, icons, and bundled PDF.js files.
+
+## New in 7.7.0
+
+- **AI summary**: a condensed edition of a book, section by section, in the book's own order, voice and terms. Open it from the book's menu (**AI summary**) or **≡ Summary** in the reader.
+- **Choose the length**: Glance (3%), Brief (7%), Standard (12%), Detailed (20%), or any value from 2% to 30%. Summaries of different lengths are kept side by side.
+- **Back to the source**: every paragraph carries a page link into the PDF. Quoted phrases and numbers are matched against those pages and anything not found is flagged. This does not verify every sentence.
+- **Choose what goes in**: chapters come from the PDF's contents list or chapter headings; index, references and similar are left out by default.
+- **Stop and resume**: each section is saved as it finishes. Keep Pagewise open while it works.
+- **Finished by summary** moves a book to Finished and says so on the Plan.
+- Needs your own Anthropic API key and costs money per summary; the estimate is shown first. The text of the sections you choose is sent to Anthropic. Scanned PDFs without text cannot be summarised.
+- Summaries are saved on the device and included in backups.
+
+## New in 7.6.0
+
+- **The Pencil writes straight away.** No need to press Mark first.
+- **Double-tap the Pencil tip** on one spot to switch to the eraser and back. The Pencil's side double-tap is not passed to web apps by iPadOS.
+- **Fingers turn pages** while marking: swipe, or tap the left or right edge.
+- **Smaller toolbar:** tools, colours, undo and redo in one place; the rest under ⋯.
+- Fixed: writing just after a page turn could save ink to the wrong page.
+
+## New in 7.5.0
+
+- **Palm rejection** in Mark mode and in journals. With a Pencil, a resting hand no longer draws, undoes, hides tools or presses buttons. Journals take a finger only when Finger is on.
+- **Hidden tools come back** with the Tools button at the top of the page.
+- **Several core books** at once, shown at the top of the Library.
+- **100% read moves to Finished** by itself. Set it to Core again to reread.
+- **Words to learn** on the front page, with meanings and a Test me mode.
+- **Today's protocol**: the plan's rhythm as a checklist that ticks itself, and a Study button in the reader with the steps for that book.
 
 ## New in 7.4.0
 
