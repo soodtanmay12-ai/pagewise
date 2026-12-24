@@ -1,6 +1,21 @@
-# Pagewise · Reading Room v7.7.0
+# Pagewise · Reading Room v7.8.0
 
 Pagewise is a local-first reading PWA for PDF books, book-wide journals, and Apple Pencil annotations. The application UI, CSS, JavaScript, and a developer-only handover are embedded in `index.html`. The PWA also needs its manifest, service worker, icons, and bundled PDF.js files.
+
+## New in 7.9.0
+
+- **Time tab.** Time today, this week, this month and all time; by day, week or month; by book; by time of day; and each sitting.
+- **Per page.** Open a book in the Time tab (or its menu, "Time per page") for a map of every page and the time spent on it.
+- **All interaction.** Reading, marking, the book's journal, its AI summary, and look-ups and recall boxes are counted separately. Today's goal and streak still use reading and marking only.
+- **What is new data.** Page, sitting and time-of-day figures start from this update. Earlier days keep their totals.
+- **How it counts.** Only while Pagewise is on screen and you have touched it within the idle limit (Settings, 2 minutes by default).
+
+## New in 7.8.0
+
+- **Free AI summaries.** AI summary now uses Google Gemini's free tier by default. Make a key at aistudio.google.com (no card), and paste it the first time you make a summary.
+- **Free has limits.** Google caps requests per minute and per day, and each section is one request. When the day's requests run out, Resume later or switch model; finished sections are kept.
+- **Free is not private.** Google uses free-tier text and replies to improve its products, and human reviewers may read them.
+- Claude models remain as a paid option. Explain still uses your Anthropic key.
 
 ## New in 7.7.0
 
@@ -10,7 +25,7 @@ Pagewise is a local-first reading PWA for PDF books, book-wide journals, and App
 - **Choose what goes in**: chapters come from the PDF's contents list or chapter headings; index, references and similar are left out by default.
 - **Stop and resume**: each section is saved as it finishes. Keep Pagewise open while it works.
 - **Finished by summary** moves a book to Finished and says so on the Plan.
-- Needs your own Anthropic API key and costs money per summary; the estimate is shown first. The text of the sections you choose is sent to Anthropic. Scanned PDFs without text cannot be summarised.
+- Needs your own API key (see 7.8.0 for the free one). The text of the sections you choose is sent to the provider of the model you pick. Scanned PDFs without text cannot be summarised.
 - Summaries are saved on the device and included in backups.
 
 ## New in 7.6.0
