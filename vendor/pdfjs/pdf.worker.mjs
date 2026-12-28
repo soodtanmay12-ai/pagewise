@@ -36336,14 +36336,8 @@ class PartialEvaluator {
       }
     }
     function addFakeSpaces(width, transf, textOrientation) {
-      if (textOrientation * textContentItem.spaceInFlowMin <= width && width <= textOrientation * textContentItem.spaceInFlowMax) {
-        if (textContentItem.initialized) {
-          resetLastChars();
-          textContentItem.str.push(" ");
-          intersector?.addExtraChar(" ");
-        }
-        return false;
-      }
+      // PAGEWISE patch: every inter-word gap ends the item (upstream keeps small gaps inside one item),
+      // so each word carries its own printed position and width and selection sits on the words.
       const fontName = textContentItem.fontName;
       let height = 0;
       if (textContentItem.vertical) {

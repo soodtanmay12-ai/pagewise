@@ -1,9 +1,9 @@
-/* Pagewise service worker · v7.9.0
+/* Pagewise service worker · v8.1.0
    Contract (see handover): cache `pagewise-reading-room-<app version>`; cache-first assets; network-first navigation with a
    3.5 s timeout and an offline fallback to the cached shell; updates wait for the user (no skipWaiting on install, only on the
    SKIP_WAITING message); only caches with the Pagewise prefix are ever read or deleted, because other apps can share this origin.
    Release rule: VERSION must change every release, otherwise the browser sees an identical sw.js and never offers an update. */
-const VERSION='7.9.0';
+const VERSION='8.1.0';
 const PREFIX='pagewise-reading-room-';
 const CACHE=PREFIX+VERSION;
 const NAV_TIMEOUT=3500;
@@ -13,7 +13,14 @@ const SHELL=[
   './','./index.html','./manifest.webmanifest',
   './icons/icon.svg','./icons/icon-192.png','./icons/icon-512.png',
   './icons/icon-maskable-192.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png',
-  './vendor/pdfjs/pdf.mjs','./vendor/pdfjs/pdf.worker.mjs'
+  './vendor/pdfjs/pdf.mjs','./vendor/pdfjs/pdf.worker.mjs',
+  './vendor/theme/grain.webp',
+  './vendor/fonts/cormorant-500-italic.woff2',
+  './vendor/fonts/cormorant-500.woff2',
+  './vendor/fonts/cormorant-600.woff2',
+  './vendor/fonts/jost-latin-400-normal.woff2',
+  './vendor/fonts/jost-latin-500-normal.woff2',
+  './vendor/fonts/jost-latin-600-normal.woff2'
 ];
 /* Warmed in the background after install. Failure never fails install; anything missed is cached on first use. */
 const OPTIONAL=[

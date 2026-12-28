@@ -1,6 +1,21 @@
-# Pagewise · Reading Room v7.8.0
+# Pagewise · Reading Room v8.1.0
 
 Pagewise is a local-first reading PWA for PDF books, book-wide journals, and Apple Pencil annotations. The application UI, CSS, JavaScript, and a developer-only handover are embedded in `index.html`. The PWA also needs its manifest, service worker, icons, and bundled PDF.js files.
+
+## New in 8.1.0
+
+- **Text selection fixed.** The highlight now sits on the words you touch, across the whole line.
+- **Sentence bookmarks.** Touch and hold a sentence while reading. They are listed in Contents > Bookmarks. Not available on scanned pages without text.
+- **New look.** A quiet leather-book theme: fine-grain espresso leather, one gold rule and a ribbon on the book in hand, ivory pages, flat ivory writing tools, light and dark. New app icon: on iPad, remove Pagewise from the Home Screen and add it again to see it. Export a backup first, as removing it can clear its stored books.
+- **Upload the whole package**, including the new `vendor/theme` and `vendor/fonts` folders and the changed `vendor/pdfjs/pdf.worker.mjs`.
+
+## New in 8.0.0
+
+- **Same features, less clutter.** One checklist on Today, one bar in the reader, grouped Settings, foldable Plan pages.
+- **Page turns.** Tap the left or right quarter of the page, or swipe. Taps no longer die after a stray palm contact, and a stalled page reopens on the next tap.
+- **Back to the book.** A journal opened while reading has a "Book · p. N" button that returns to the same page.
+- **Where things moved.** Focus, study steps, summary and finish session are under the clock button in the reader. Bookmarks are inside Contents. Core reads are toggled from a book's ⋯ menu. Your weekly chart and heatmap are on the Time tab.
+- **New look.** New icons, switches and bottom sheets.
 
 ## New in 7.9.0
 
@@ -19,7 +34,7 @@ Pagewise is a local-first reading PWA for PDF books, book-wide journals, and App
 
 ## New in 7.7.0
 
-- **AI summary**: a condensed edition of a book, section by section, in the book's own order, voice and terms. Open it from the book's menu (**AI summary**) or **≡ Summary** in the reader.
+- **AI summary**: a condensed edition of a book, section by section, in the book's own order, voice and terms. Open it from the book's menu (**AI summary**) or **Summary** under the clock button in the reader.
 - **Choose the length**: Glance (3%), Brief (7%), Standard (12%), Detailed (20%), or any value from 2% to 30%. Summaries of different lengths are kept side by side.
 - **Back to the source**: every paragraph carries a page link into the PDF. Quoted phrases and numbers are matched against those pages and anything not found is flagged. This does not verify every sentence.
 - **Choose what goes in**: chapters come from the PDF's contents list or chapter headings; index, references and similar are left out by default.
