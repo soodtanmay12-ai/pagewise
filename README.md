@@ -1,12 +1,26 @@
-# Pagewise · Reading Room v8.1.0
+# Pagewise · Reading Room v8.1.2
 
 Pagewise is a local-first reading PWA for PDF books, book-wide journals, and Apple Pencil annotations. The application UI, CSS, JavaScript, and a developer-only handover are embedded in `index.html`. The PWA also needs its manifest, service worker, icons, and bundled PDF.js files.
 
-## New in 8.1.0
+## New in 8.1.2
 
+Reader fixes, mostly for full screen with the tools hidden.
+
+- **Resting your hand no longer deadens the buttons.** Tools, the side arrows and the toolbar respond while your palm is on the glass.
+- **Page turns after writing.** A quick tap at the edge turns the page even just after a Pencil stroke.
+- **Pointer and Define** no longer block swiping between pages (with Finger off).
+- **Back** (the system gesture) leaves full screen first and keeps the book open.
+- **No surprise eraser** from writing a colon or dots right after a word.
+- **Writing while the page redraws** (just after showing or hiding tools) stays where you drew it.
+- **Two-finger tap** still undoes, and now says "Stroke undone" when the tools are hidden. It can be turned off in Settings.
+
+## New in 8.1.1
+
+- **Full page and Hide tools work again.** Both had been broken since 8.0.0. In Mark mode, tap Full page, then Hide tools, and keep writing or erasing; tap Tools at the top to change tool. That button now also responds to a finger straight after Pencil writing.
+- **More menu readable** in the writing tools.
 - **Text selection fixed.** The highlight now sits on the words you touch, across the whole line.
 - **Sentence bookmarks.** Touch and hold a sentence while reading. They are listed in Contents > Bookmarks. Not available on scanned pages without text.
-- **New look.** A quiet leather-book theme: fine-grain espresso leather, one gold rule and a ribbon on the book in hand, ivory pages, flat ivory writing tools, light and dark. New app icon: on iPad, remove Pagewise from the Home Screen and add it again to see it. Export a backup first, as removing it can clear its stored books.
+- **New look.** A quiet leather-book theme: fine-grain espresso leather with fine saddle stitching, a ribbon on the book in hand, ivory pages, flat ivory writing tools, light and dark. New app icon: on iPad, remove Pagewise from the Home Screen and add it again to see it. Export a backup first, as removing it can clear its stored books.
 - **Upload the whole package**, including the new `vendor/theme` and `vendor/fonts` folders and the changed `vendor/pdfjs/pdf.worker.mjs`.
 
 ## New in 8.0.0

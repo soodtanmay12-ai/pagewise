@@ -1,9 +1,9 @@
-/* Pagewise service worker · v8.1.0
+/* Pagewise service worker · v8.1.2
    Contract (see handover): cache `pagewise-reading-room-<app version>`; cache-first assets; network-first navigation with a
    3.5 s timeout and an offline fallback to the cached shell; updates wait for the user (no skipWaiting on install, only on the
    SKIP_WAITING message); only caches with the Pagewise prefix are ever read or deleted, because other apps can share this origin.
    Release rule: VERSION must change every release, otherwise the browser sees an identical sw.js and never offers an update. */
-const VERSION='8.1.0';
+const VERSION='8.1.2';
 const PREFIX='pagewise-reading-room-';
 const CACHE=PREFIX+VERSION;
 const NAV_TIMEOUT=3500;
@@ -15,6 +15,9 @@ const SHELL=[
   './icons/icon-maskable-192.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png',
   './vendor/pdfjs/pdf.mjs','./vendor/pdfjs/pdf.worker.mjs',
   './vendor/theme/grain.webp',
+  './vendor/theme/stitch.svg',
+  './vendor/theme/seam-x.svg',
+  './vendor/theme/seam-y.svg',
   './vendor/fonts/cormorant-500-italic.woff2',
   './vendor/fonts/cormorant-500.woff2',
   './vendor/fonts/cormorant-600.woff2',
