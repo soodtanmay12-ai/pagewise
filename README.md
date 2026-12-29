@@ -1,6 +1,15 @@
-# Pagewise · Reading Room v8.1.2
+# Pagewise · Reading Room v8.2.0
 
 Pagewise is a local-first reading PWA for PDF books, book-wide journals, and Apple Pencil annotations. The application UI, CSS, JavaScript, and a developer-only handover are embedded in `index.html`. The PWA also needs its manifest, service worker, icons, and bundled PDF.js files.
+
+## New in 8.2.0
+
+- **The Pencil is always a pen.** With the tools closed, anything the Pencil touches is written, over printed text too. Select text with a finger.
+- **Double tap for the eraser.** Pencil or finger. Double tap again for the pen. A brief "Eraser" or "Pen" confirms it.
+- **The eraser rubs out as it moves**, in books and journals.
+- **Tools open only from Mark.** In full screen, tap the middle of the page once, then Mark. Hide tools takes you back to the bare page.
+- **Cleaner full screen.** The Tools button at the top and the side arrows are gone. Turn pages by tapping the edge or swiping.
+- Just after writing, wait a second or two before tapping near the same spot, so a resting hand is not mistaken for a tap.
 
 ## New in 8.1.2
 
